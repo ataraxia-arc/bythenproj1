@@ -1,0 +1,61 @@
+{
+  "name": "bythen",
+  "private": true,
+  "sideEffects": false,
+  "type": "module",
+  "overrides": {
+    "nf3": "0.3.17"
+  },
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build && npm run db:migrate && npm run db:verify",
+    "db:migrate": "node scripts/migrate.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test 'scripts/*.test.mjs' 'src/**/*.test.ts'",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "db:verify": "node scripts/verify-shared-quota.mjs",
+    "qa:browser": "node scripts/qa/browser.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource-variable/public-sans": "^5.3.1",
+    "@tailwindcss/vite": "^4.3.0",
+    "@tanstack/react-router": "^1.170.0",
+    "@tanstack/react-start": "^1.168.60",
+    "@tanstack/router-plugin": "^1.168.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "lightningcss": "^1.28.0",
+    "lucide-react": "^0.510.0",
+    "nitro": "3.0.260610-beta",
+    "pg": "^8.16.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^5.7.0",
+    "vite": "^8.3.7",
+    "zod": "^4.4.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@types/node": "^22.16.5",
+    "@types/pg": "^8.11.10",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.20.0",
+    "eslint-config-prettier": "^10.1.1",
+    "eslint-plugin-prettier": "^5.2.6",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^15.15.0",
+    "playwright": "^1.62.0",
+    "prettier": "^3.4.0",
+    "typescript-eslint": "^8.56.1"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "license": "MIT"
+}

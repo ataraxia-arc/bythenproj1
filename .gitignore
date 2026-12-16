@@ -1,0 +1,19 @@
+# Credentials and local env. Never commit a real key.
+.secrets/
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated output
+node_modules/
+.node_modules.lock
+.vercel/
+.output/
+dist/
+.nitro/
+*.tsbuildinfo
+
+# Logs, tool caches, and local preview state
+*.log
+artifacts/
+.tanstack/
